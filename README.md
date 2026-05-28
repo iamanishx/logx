@@ -1,6 +1,8 @@
 # logx
 
-A lightweight, super fast JSONL log ingestion server built in Rust with Axum. It partitions logs day-by-day and periodically syncs completed logs to Cloudflare R2. No database needed.
+A lightweight, super fast JSONL log ingestion server built in Rust with Axum. It
+partitions logs day-by-day and periodically syncs completed logs to Cloudflare
+R2. No database needed.
 
 ## Setup
 
@@ -30,6 +32,7 @@ cargo test
 ## Ingesting Logs
 
 ### Send a single log
+
 ```bash
 curl -X POST http://localhost:3000/logs \
   -H "Content-Type: application/json" \
@@ -37,6 +40,7 @@ curl -X POST http://localhost:3000/logs \
 ```
 
 ### Send a batch of logs
+
 ```bash
 curl -X POST http://localhost:3000/logs \
   -H "Content-Type: application/json" \
@@ -49,11 +53,13 @@ curl -X POST http://localhost:3000/logs \
 ## Querying Logs
 
 ### Get all logs for a day
+
 ```bash
 curl http://localhost:3000/logs/2026-05-28
 ```
 
 ### Get logs filtered by an ID
+
 ```bash
 curl http://localhost:3000/logs/2026-05-28?id=tx_101
 ```
