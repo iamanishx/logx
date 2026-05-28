@@ -1,0 +1,13 @@
+# Build targets
+/target
+
+# Sensitive credentials & environment configurations
+.env
+.env.local
+.env.*.local
+
+
+# IDE & OS-specific files
+.vscode/
+.idea/
+.DS_Store

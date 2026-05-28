@@ -1,0 +1,3 @@
+{"id":"tx_101","level":"INFO","message":"payment processed"}
+{"id":"tx_102","level":"WARN","message":"retry connection"}
+{"id":"tx_101","level":"INFO","message":"receipt sent"}
